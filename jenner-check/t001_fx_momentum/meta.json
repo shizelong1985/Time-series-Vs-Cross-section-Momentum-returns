@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_fx_momentum",
+  "source_file": "TS_VS_XS_Momentum.sas",
+  "source_blob_sha": "3ff6f5281efdbd2f6f52662850f49a3222d369f5",
+  "source_commit": "c3b789f13bf8e756a9fb0ede4dc211f98a77842f",
+  "tier": "real_data",
+  "notes": "Core FX momentum (TS vs XS) script. PROC IMPORT replaced with DATALINES (EUR/GBP/JPY, 30 obs). EWMA via DATA step retain with separate accumulator to avoid warmup contamination. Rolling std via circular buffer array. PROC EXPAND ewma/movstd transforms not used due to Jenner compatibility issue. ASH libname reference and date-filter guards removed."
+}

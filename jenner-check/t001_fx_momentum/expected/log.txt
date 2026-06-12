@@ -1,0 +1,251 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to MAX.
+NOTE: DATA WORK.SPOT
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote WORK.SPOT (30 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=WORK.SPOT
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 30 rows from WORK.SPOT.
+NOTE: Wrote WORK.SPOT (30 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=SPOT
+
+NOTE: Created 90 rows.
+NOTE: Output written to /tmp/work/work/e784e318-d411-477e-bb75-ae39647eb147/spot_new.avro.
+NOTE: DATA WORK.SPOT_NEW
+
+
+NOTE: Read 90 rows from WORK.SPOT_NEW.
+NOTE: Wrote WORK.SPOT_NEW (90 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=SPOT_NEW
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 90 rows from SPOT_NEW.
+NOTE: Wrote SPOT_NEW (90 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA SPOT_NEW
+
+
+NOTE: Read 90 rows from SPOT_NEW.
+NOTE: Wrote SPOT_NEW (90 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA SPOT_NEW
+
+
+NOTE: Read 90 rows from SPOT_NEW.
+NOTE: Wrote SPOT_NEW (90 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA COMPACTDATA3
+
+
+NOTE: Read 90 rows from SPOT_NEW.
+NOTE: Wrote COMPACTDATA3 (90 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA COMPACTDATA3
+
+
+NOTE: Read 90 rows from COMPACTDATA3.
+NOTE: Wrote COMPACTDATA3 (90 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA COMPACTDATA3
+
+
+NOTE: Read 90 rows from COMPACTDATA3.
+NOTE: Wrote COMPACTDATA3 (90 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA COMPACTDATA3
+
+
+NOTE: Read 90 rows from COMPACTDATA3.
+NOTE: Wrote COMPACTDATA3 (90 rows, 22 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA COMPACTDATA3
+
+
+NOTE: Read 90 rows from COMPACTDATA3.
+NOTE: Wrote COMPACTDATA3 (90 rows, 23 columns).
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+NOTE: DATA COMPACTDATA3
+
+
+NOTE: Read 90 rows from COMPACTDATA3.
+NOTE: Wrote COMPACTDATA3 (90 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+NOTE: DATA COMPACTDATA3
+
+
+NOTE: Read 90 rows from COMPACTDATA3.
+NOTE: Wrote COMPACTDATA3 (90 rows, 25 columns).
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+NOTE: DATA COMPACTDATA3
+
+
+NOTE: Read 90 rows from COMPACTDATA3.
+NOTE: Wrote COMPACTDATA3 (90 rows, 25 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA COMPACTDATA3
+
+
+NOTE: Read 90 rows from COMPACTDATA3.
+NOTE: Wrote COMPACTDATA3 (90 rows, 28 columns).
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+NOTE: DATA COMPACTDATA3
+
+
+NOTE: Read 90 rows from COMPACTDATA3.
+NOTE: Wrote COMPACTDATA3 (90 rows, 32 columns).
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+NOTE: DATA COMPACTDATA3D
+
+
+NOTE: Read 90 rows from COMPACTDATA3.
+NOTE: Wrote COMPACTDATA3D (90 rows, 32 columns).
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+NOTE: PROC SORT data=CompactData3D
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 90 rows from CompactData3D.
+NOTE: Wrote CompactData4 (90 rows, 32 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA COMPACTDATA4
+
+
+NOTE: Read 90 rows from COMPACTDATA4.
+NOTE: Wrote COMPACTDATA4 (72 rows, 32 columns).
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+NOTE: PROC RANK data=CompactData4 out=Some("Ranks_MOM_LOW")
+
+
+NOTE: Read 72 rows from /tmp/work/work/e784e318-d411-477e-bb75-ae39647eb147/compactdata4.avro.
+NOTE: Wrote /tmp/work/work/e784e318-d411-477e-bb75-ae39647eb147/ranks_mom_low.avro (72 rows, 33 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC RANK data=CompactData4 out=Some("Ranks_MOM_HIGH") descending
+
+
+NOTE: Read 72 rows from /tmp/work/work/e784e318-d411-477e-bb75-ae39647eb147/compactdata4.avro.
+NOTE: Wrote /tmp/work/work/e784e318-d411-477e-bb75-ae39647eb147/ranks_mom_high.avro (72 rows, 33 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table CompactData5 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA COMPACTDATA5
+
+
+NOTE: Read 72 rows from COMPACTDATA5.
+NOTE: Wrote COMPACTDATA5 (72 rows, 35 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT
+
+
+NOTE: Read 72 rows from COMPACTDATA5.
+NOTE: Wrote CROSS_PORT (48 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT
+
+
+NOTE: Read 48 rows from CROSS_PORT.
+NOTE: Wrote CROSS_PORT (48 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT1
+
+
+NOTE: Read 48 rows from CROSS_PORT.
+NOTE: Wrote CROSS_PORT1 (24 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA COMPACTDATA1_T
+
+
+NOTE: Read 72 rows from COMPACTDATA5.
+NOTE: Wrote COMPACTDATA1_T (72 rows, 35 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table COMPACTDATA1_TB created.
+NOTE: PROC SQL statement used.
+NOTE: DATA CROSS_PORT_MOM_T
+
+
+NOTE: Read 72 rows from COMPACTDATA1_TB.
+NOTE: Wrote CROSS_PORT_MOM_T (72 rows, 37 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT_MOM_T
+
+
+NOTE: Read 72 rows from CROSS_PORT_MOM_T.
+NOTE: Wrote CROSS_PORT_MOM_T (72 rows, 38 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT_MOM_T1
+
+
+NOTE: Read 72 rows from CROSS_PORT_MOM_T.
+NOTE: Wrote CROSS_PORT_MOM_T1 (24 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Cross-Section FX Momentum Portfolio Returns.
+NOTE: PROC PRINT data=CROSS_PORT1
+
+NOTE: PROC PRINT completed: 24 observations printed, 2 variables
+NOTE: Option TITLE changed to Time-Series FX Momentum Portfolio Returns.
+NOTE: PROC PRINT data=CROSS_PORT_MOM_T1
+
+NOTE: PROC PRINT completed: 24 observations printed, 2 variables

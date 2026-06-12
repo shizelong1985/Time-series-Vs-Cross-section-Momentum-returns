@@ -1,0 +1,398 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to MAX.
+NOTE: DATA WORK.SPOT
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote WORK.SPOT (30 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA WORK.FWD
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote WORK.FWD (30 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA WORK.CPI
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote WORK.CPI (30 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA WORK.CPI_USD
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote WORK.CPI_USD (30 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=WORK.SPOT
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 30 rows from WORK.SPOT.
+NOTE: Wrote WORK.SPOT (30 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=SPOT
+
+NOTE: Created 90 rows.
+NOTE: Output written to /tmp/work/work/7b58140d-ef68-4b1d-ba81-5eeac4347600/spot_new.avro.
+NOTE: DATA WORK.SPOT_NEW
+
+
+NOTE: Read 90 rows from WORK.SPOT_NEW.
+NOTE: Wrote WORK.SPOT_NEW (90 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=WORK.FWD
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 30 rows from WORK.FWD.
+NOTE: Wrote WORK.FWD (30 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=FWD
+
+NOTE: Created 90 rows.
+NOTE: Output written to /tmp/work/work/7b58140d-ef68-4b1d-ba81-5eeac4347600/fwd_new.avro.
+NOTE: DATA WORK.FWD_NEW
+
+
+NOTE: Read 90 rows from WORK.FWD_NEW.
+NOTE: Wrote WORK.FWD_NEW (90 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=CPI
+
+NOTE: Created 90 rows.
+NOTE: Output written to /tmp/work/work/7b58140d-ef68-4b1d-ba81-5eeac4347600/cpi_new.avro.
+NOTE: DATA WORK.CPI_NEW
+
+
+NOTE: Read 90 rows from WORK.CPI_NEW.
+NOTE: Wrote WORK.CPI_NEW (90 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table CompactData created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=CompactData
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 90 rows from CompactData.
+NOTE: Wrote CompactData (90 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA CompactData1
+
+
+NOTE: Read 90 rows from CompactData.
+NOTE: Wrote CompactData1 (90 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA COMPACTDATA1
+
+
+NOTE: Read 90 rows from COMPACTDATA1.
+NOTE: Wrote COMPACTDATA1 (90 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA COMPACTDATA1
+
+
+NOTE: Read 90 rows from COMPACTDATA1.
+NOTE: Wrote COMPACTDATA1 (90 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA COMPACTDATA1
+
+
+NOTE: Read 90 rows from COMPACTDATA1.
+NOTE: Wrote COMPACTDATA1 (84 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table CompactData2 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA COMPACTDATA2
+
+
+NOTE: Read 84 rows from COMPACTDATA2.
+NOTE: Wrote COMPACTDATA2 (84 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table CompactData3 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table CompactData3 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA COMPACTDATA3
+
+
+NOTE: Read 84 rows from COMPACTDATA3.
+NOTE: Wrote COMPACTDATA3 (84 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table COMPACTDATA4 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table COMPACTDATA5 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA COMPACTDATA5
+
+
+NOTE: Read 84 rows from COMPACTDATA5.
+NOTE: Wrote COMPACTDATA5 (84 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC RANK data=CompactData2 out=Some("Ranks_CARRY_LOW")
+
+
+NOTE: Read 84 rows from /tmp/work/work/7b58140d-ef68-4b1d-ba81-5eeac4347600/compactdata2.avro.
+NOTE: Wrote /tmp/work/work/7b58140d-ef68-4b1d-ba81-5eeac4347600/ranks_carry_low.avro (84 rows, 10 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC RANK data=CompactData2 out=Some("Ranks_CARRY_HIGH") descending
+
+
+NOTE: Read 84 rows from /tmp/work/work/7b58140d-ef68-4b1d-ba81-5eeac4347600/compactdata2.avro.
+NOTE: Wrote /tmp/work/work/7b58140d-ef68-4b1d-ba81-5eeac4347600/ranks_carry_high.avro (84 rows, 10 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC RANK data=CompactData5 out=Some("Ranks_VALUE_LOW")
+
+
+NOTE: Read 84 rows from /tmp/work/work/7b58140d-ef68-4b1d-ba81-5eeac4347600/compactdata5.avro.
+NOTE: Wrote /tmp/work/work/7b58140d-ef68-4b1d-ba81-5eeac4347600/ranks_value_low.avro (84 rows, 15 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC RANK data=CompactData5 out=Some("Ranks_VALUE_HIGH") descending
+
+
+NOTE: Read 84 rows from /tmp/work/work/7b58140d-ef68-4b1d-ba81-5eeac4347600/compactdata5.avro.
+NOTE: Wrote /tmp/work/work/7b58140d-ef68-4b1d-ba81-5eeac4347600/ranks_value_high.avro (84 rows, 15 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table CompactData1 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA COMPACTDATA1
+
+
+NOTE: Read 84 rows from COMPACTDATA1.
+NOTE: Wrote COMPACTDATA1 (84 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT
+
+
+NOTE: Read 84 rows from COMPACTDATA1.
+NOTE: Wrote CROSS_PORT (56 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT
+
+
+NOTE: Read 56 rows from CROSS_PORT.
+NOTE: Wrote CROSS_PORT (56 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT
+
+
+NOTE: Read 56 rows from CROSS_PORT.
+NOTE: Wrote CROSS_PORT (56 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT1
+
+
+NOTE: Read 56 rows from CROSS_PORT.
+NOTE: Wrote CROSS_PORT1 (28 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table CompactData5 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA COMPACTDATA5
+
+
+NOTE: Read 84 rows from COMPACTDATA5.
+NOTE: Wrote COMPACTDATA5 (84 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT_VALUE
+
+
+NOTE: Read 84 rows from COMPACTDATA5.
+NOTE: Wrote CROSS_PORT_VALUE (56 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT_VALUE
+
+
+NOTE: Read 56 rows from CROSS_PORT_VALUE.
+NOTE: Wrote CROSS_PORT_VALUE (56 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT_VALUE
+
+
+NOTE: Read 56 rows from CROSS_PORT_VALUE.
+NOTE: Wrote CROSS_PORT_VALUE (56 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT_VALUE1
+
+
+NOTE: Read 56 rows from CROSS_PORT_VALUE.
+NOTE: Wrote CROSS_PORT_VALUE1 (28 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA COMPACTDATA1_T
+
+
+NOTE: Read 84 rows from COMPACTDATA1.
+NOTE: Wrote COMPACTDATA1_T (84 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table COMPACTDATA1_TB created.
+NOTE: PROC SQL statement used.
+NOTE: DATA CROSS_PORT_CARRY_T
+
+
+NOTE: Read 84 rows from COMPACTDATA1_TB.
+NOTE: Wrote CROSS_PORT_CARRY_T (84 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT_CARRY_T
+
+
+NOTE: Read 84 rows from CROSS_PORT_CARRY_T.
+NOTE: Wrote CROSS_PORT_CARRY_T (84 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT_CARRY_T
+
+
+NOTE: Read 84 rows from CROSS_PORT_CARRY_T.
+NOTE: Wrote CROSS_PORT_CARRY_T (84 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT_CARRY_T1
+
+
+NOTE: Read 84 rows from CROSS_PORT_CARRY_T.
+NOTE: Wrote CROSS_PORT_CARRY_T1 (28 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA COMPACTDATA5_T
+
+
+NOTE: Read 84 rows from COMPACTDATA5.
+NOTE: Wrote COMPACTDATA5_T (84 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table COMPACTDATA5_TB created.
+NOTE: PROC SQL statement used.
+NOTE: DATA CROSS_PORT_VALUE_T
+
+
+NOTE: Read 84 rows from COMPACTDATA5_TB.
+NOTE: Wrote CROSS_PORT_VALUE_T (84 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT_VALUE_T
+
+
+NOTE: Read 84 rows from CROSS_PORT_VALUE_T.
+NOTE: Wrote CROSS_PORT_VALUE_T (84 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT_VALUE_T
+
+
+NOTE: Read 84 rows from CROSS_PORT_VALUE_T.
+NOTE: Wrote CROSS_PORT_VALUE_T (84 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CROSS_PORT_VALUE_T1
+
+
+NOTE: Read 84 rows from CROSS_PORT_VALUE_T.
+NOTE: Wrote CROSS_PORT_VALUE_T1 (28 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Cross-Section Carry Portfolio Returns.
+NOTE: PROC PRINT data=CROSS_PORT1
+
+NOTE: PROC PRINT completed: 28 observations printed, 2 variables
+NOTE: Option TITLE changed to Cross-Section Value Portfolio Returns.
+NOTE: PROC PRINT data=CROSS_PORT_VALUE1
+
+NOTE: PROC PRINT completed: 28 observations printed, 2 variables
+NOTE: Option TITLE changed to Time-Series Carry Portfolio Returns.
+NOTE: PROC PRINT data=CROSS_PORT_CARRY_T1
+
+NOTE: PROC PRINT completed: 28 observations printed, 2 variables
+NOTE: Option TITLE changed to Time-Series Value Portfolio Returns.
+NOTE: PROC PRINT data=CROSS_PORT_VALUE_T1
+
+NOTE: PROC PRINT completed: 28 observations printed, 2 variables
