@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_value_carry",
+  "source_file": "TS_VS_XS_VALUE_CARRY.sas",
+  "source_blob_sha": "972aeb081551dc30af678d7606491192fb4bd0dc",
+  "source_commit": "c3b789f13bf8e756a9fb0ede4dc211f98a77842f",
+  "tier": "real_data",
+  "notes": "Value and carry strategy script. Requires 4 external files (SPOT/FWD/CPI/CPI_USD xlsx). All replaced with inline DATALINES (EUR/GBP/JPY, 30 quarterly observations). Carry = annualised forward premium; value = PPP deviation from annual mean. Both TS and XS portfolios tested. No EWMA needed (no PROC EXPAND issues)."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_commodity_momentum",
+  "source_file": "TS_VS_XS_Momentum_COMMODITY.sas",
+  "source_blob_sha": "e04228460b1249b9c73f980ce1280af965704e7d",
+  "source_commit": "c3b789f13bf8e756a9fb0ede4dc211f98a77842f",
+  "tier": "real_data",
+  "notes": "Commodity momentum script (GOLD/CRUDE/SILVER). Adapts PROC IMPORT from Windows path to inline DATALINES. Same DATA step EWMA/rolling-std pattern as t001. ASH libname save and date-filter guards removed. proc datasets kill at top skipped (WORK clean at run start)."
+}

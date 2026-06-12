@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T00:49:49.899268Z",
+  "_captured_run_id": "r_019eb94e380773a08e90f1b1d348a851",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote COMPACTDATA4",
+    "NOTE: PROC RANK",
+    "NOTE: PROC PRINT"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

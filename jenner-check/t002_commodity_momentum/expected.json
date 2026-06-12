@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T00:52:09.774052+00:00",
+  "_captured_run_id": "r_019eb950543e7d819d51c03b1fe92e8c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote COMPACTDATA4",
+    "NOTE: PROC RANK",
+    "Cross-Section Commodity Momentum"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
